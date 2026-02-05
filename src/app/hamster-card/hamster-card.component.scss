@@ -1,0 +1,55 @@
+.card {
+    min-height: 550px;
+    overflow: hidden; // pour cacher tout ce qui deborde la carte(card).
+    position: relative;
+
+    img {
+        width: 100%;
+    }
+
+    p {
+        padding-left: 16px;
+        padding-right: 16px;
+        color: rgba($color: #000000, $alpha: 0.8);
+        font-size: 20px;
+    }
+
+    button {
+        width: 50%;
+        position: absolute; // Position absolute par rapport a la carte qui est relative(dc le bouton est devant la carte)
+        bottom: 0; // ici on precise que le bouton doit se placer au fond en bas de la carte.
+        height: 32px;
+        background-color: white;
+        border: unset;// pour annuler toutes les autres bordures
+        border-top: 1px solid rgba(0, 0, 0, 0.1); // donc seul la bordure ci sera valable.
+        cursor: pointer;
+        
+        &:first-child {
+            left: 0;
+        }
+        
+        &:last-child {
+            right: 0;
+            border-left: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        &:hover {
+            background-color: rgba($color: #000000, $alpha: 0.05);
+        }
+
+        mat-icons {
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }
+
+
+
+
+}
